@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+*.env
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+
+# SQLite data
+data/
+*.db
+*.sqlite
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
